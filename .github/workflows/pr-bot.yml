@@ -77,6 +77,8 @@ jobs:
                 "",
                 `**Allowed types:** ${types.join(", ")}`,
                 "",
+                "Please update your PR title and try again.",
+                "",
             ]
             }
 
