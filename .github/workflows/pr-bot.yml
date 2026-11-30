@@ -80,7 +80,7 @@ jobs:
                 "Please update your PR title and try again.",
                 "",
                 validationMarker
-            ]
+              ].join("\n");
             }
 
             
