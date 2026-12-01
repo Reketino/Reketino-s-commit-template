@@ -81,8 +81,11 @@ jobs:
                 "",
                 validationMarker
               ].join("\n");
-            }
 
+              if (existingValidationComment) {
+              
+              }
+            }
             
 
             if (!match || !types.includes(match[1])) {
