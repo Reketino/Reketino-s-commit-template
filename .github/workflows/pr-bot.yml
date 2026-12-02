@@ -83,7 +83,9 @@ jobs:
               ].join("\n");
 
               if (existingValidationComment) {
-              
+                await github.rest.issues.updateComment({
+                
+                })
               }
             }
             
