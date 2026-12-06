@@ -90,7 +90,9 @@ jobs:
                   body: errorComment
                 });
               } else {
+                await github.rest.issues.createComment({
                 
+                })
               }
             }
             
