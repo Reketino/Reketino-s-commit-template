@@ -89,6 +89,8 @@ jobs:
                   comment_id: existingValidationComment.id,
                   body: errorComment
                 });
+              } else {
+                
               }
             }
             
