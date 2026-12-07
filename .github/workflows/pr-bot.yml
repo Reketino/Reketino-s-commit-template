@@ -91,7 +91,10 @@ jobs:
                 });
               } else {
                 await github.rest.issues.createComment({
-                
+                  owner,
+                  repo,
+                  issue_number: pull_number,
+                  body: errorComment
                 })
               }
             }
