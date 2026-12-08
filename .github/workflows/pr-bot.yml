@@ -95,8 +95,11 @@ jobs:
                   repo,
                   issue_number: pull_number,
                   body: errorComment
-                })
+                });
               }
+
+              core.setFailed("Invalid PR title format.");
+              return;
             }
             
             const type = match[1];
