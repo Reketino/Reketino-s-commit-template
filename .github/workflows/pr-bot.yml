@@ -101,6 +101,12 @@ jobs:
               core.setFailed("Invalid PR title format.");
               return;
             }
+
+            if (existingValidationComment) {
+              await github.rest.issues.deleteComment({
+                
+              })
+            }
             
             const type = match[1];
             
