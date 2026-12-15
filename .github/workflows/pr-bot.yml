@@ -111,7 +111,7 @@ jobs:
             const type = match[1];
 
             const latestPR = await github.rest.pulls.get({
-            
+              owner,
             })
             
             if (!match || !types.includes(match[1])) {
