@@ -105,6 +105,7 @@ jobs:
             if (existingValidationComment) {
               await github.rest.issues.deleteComment({
                 owner,
+                repo,
               })
             }
             
