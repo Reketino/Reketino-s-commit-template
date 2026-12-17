@@ -106,6 +106,7 @@ jobs:
               await github.rest.issues.deleteComment({
                 owner,
                 repo,
+                issue_number: pull_number,
               })
             }
             
