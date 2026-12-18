@@ -107,7 +107,8 @@ jobs:
                 owner,
                 repo,
                 issue_number: pull_number,
-              })
+                labels: [type]
+              });
             }
             
             const type = match[1];
