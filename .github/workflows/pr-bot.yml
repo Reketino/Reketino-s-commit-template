@@ -117,6 +117,10 @@ jobs:
               repo,
               pull_number,
             });
+
+            const existingLabels = latestPr.data.labels.map(
+            
+            );
             
             if (!match || !types.includes(match[1])) {
               await github.rest.issues.createComment({
