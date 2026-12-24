@@ -119,7 +119,7 @@ jobs:
             });
 
             const existingLabels = latestPr.data.labels.map(
-            
+              label => label.name
             );
             
             if (!match || !types.includes(match[1])) {
