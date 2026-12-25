@@ -121,6 +121,10 @@ jobs:
             const existingLabels = latestPr.data.labels.map(
               label => label.name
             );
+
+            if (!existingLabels.includes(type)) {
+            
+            }
             
             if (!match || !types.includes(match[1])) {
               await github.rest.issues.createComment({
