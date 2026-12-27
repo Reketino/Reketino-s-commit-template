@@ -124,7 +124,7 @@ jobs:
 
             if (!existingLabels.includes(type)) {
               await github.rest.issues.addLabels({
-              
+                owner,
               })
             }
             
