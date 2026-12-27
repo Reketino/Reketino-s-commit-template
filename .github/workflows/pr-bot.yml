@@ -123,7 +123,9 @@ jobs:
             );
 
             if (!existingLabels.includes(type)) {
-            
+              await github.rest.issues.addLabels({
+              
+              })
             }
             
             if (!match || !types.includes(match[1])) {
