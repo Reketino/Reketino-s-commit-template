@@ -128,7 +128,9 @@ jobs:
                 repo,
                 issue_number: pull_number,
                 labels: [type]
-              })
+              });
+
+              console.log(`Added label: ${type}`);
             }
             
             if (!match || !types.includes(match[1])) {
