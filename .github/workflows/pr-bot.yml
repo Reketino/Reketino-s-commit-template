@@ -128,7 +128,7 @@ jobs:
                 repo,
                 issue_number: pull_number,
                 labels: [type]
-              })
+              });
             }
             
             if (!match || !types.includes(match[1])) {
